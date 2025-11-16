@@ -52,7 +52,7 @@
   "homepage": "https://github.com/Unicorn/vs-freemarker#readme",
   "dependencies": {},
   "devDependencies": {
-    "js-yaml": "^3.13.1"
+    "js-yaml": "^4.1.1"
   },
   "scripts": {
     "build-yaml": "js-yaml syntaxes/ftl.tmLanguage.yaml > syntaxes/ftl.tmLanguage.json",
